@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Backups
+backups/
+keys/
+logs/
+temp/
+
+# Database
+*.db
+
+# Cache
+backup_cache.json
+
+# VSCode
+.vscode/
+
+# Build
+dist/
+build/
+
+# EXE
+*.exe
